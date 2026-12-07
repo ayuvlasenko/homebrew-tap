@@ -3,8 +3,8 @@ class Agentg < Formula
 
   desc "Telegram user client for AI agents that test Telegram bots"
   homepage "https://github.com/ayuvlasenko/agentg"
-  url "https://github.com/ayuvlasenko/agentg/archive/refs/tags/v0.3.0.tar.gz"
-  sha256 "4df587ea91cba37ad513177fb4dfee9060a3b23b651477fe76540285670d48d3"
+  url "https://github.com/ayuvlasenko/agentg/archive/refs/tags/v0.3.1.tar.gz"
+  sha256 "6ed6ae0cac3344a372eec505b93d422f07a0001324ed22f246ddf03baf3a3a2c"
   license "MIT"
 
   depends_on "python@3.15"
